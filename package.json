@@ -23,7 +23,7 @@
     "select2": "^4.0.13",
     "showdown": "^1.9.1",
     "strip-ansi": "^4.0.0",
-    "tar": "^7.5.3",
+    "tar": "^8.0.2",
     "unzip": "0.1.x",
     "webgme": "^2.42.1",
     "webgme-codeeditor": "^3.6.19",
